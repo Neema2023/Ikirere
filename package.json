@@ -1,20 +1,24 @@
 {
-    "name": "ikirere",
-    "version": "1.0.0",
-    "description": "A Node.js CLI weather fetcher",
-    "type": "module",
-    "main": "src/index.js",
-    "bin": {
-        "ikirere": "./src/index.js"
-    },
-    "scripts": {
-        "start": "node src/index.js"
-    },
-    "keywords": [
-        "weather",
-        "cli",
-        "nodejs"
-    ],
-    "author": "Neema",
-    "license": "MIT"
+  "name": "ikirere",
+  "version": "1.0.0",
+  "description": "A Node.js CLI weather fetcher",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ikirere": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node init && node --env-file=.env src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "weather",
+    "cli",
+    "nodejs"
+  ],
+  "author": "neema",
+  "license": "MIT"
 }
